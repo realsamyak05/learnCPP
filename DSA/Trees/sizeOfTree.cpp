@@ -76,14 +76,14 @@ int sizeOfTree(Node *root)
 int main()
 {
     int n, x;
-    cout << "Enter no. of elements : ";
+    cout << "Enter no. of elements : " << flush;
     cin >> n;
 
     Node *root = nullptr;
 
     for (int i = 0; i < n; i++)
     {
-        cout << "Enter element : ";
+        cout << "Enter element: ";
         cin >> x;
 
         root = insertEle(root, x);

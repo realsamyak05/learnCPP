@@ -1,0 +1,18 @@
+
+# Windows executables
+*.exe
+
+# Linux executables and build output
+/build/
+*.out
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
+
+# Temporary files
+*.tmp
